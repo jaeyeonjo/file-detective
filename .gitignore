@@ -1,0 +1,14 @@
+# Local-only documents
+CLAUDE.local.md
+.claude/settings.local.json
+.omc/
+
+# macOS
+.DS_Store
+
+# Build artifacts
+build/
+DerivedData/
+*.xcodeproj
+.build/
+.swiftpm/

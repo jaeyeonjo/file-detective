@@ -1,0 +1,1 @@
+한글 텍스트 샘플입니다. UTF-8 multibyte text fixture.

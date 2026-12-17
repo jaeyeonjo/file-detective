@@ -1,0 +1,346 @@
+[
+  {
+    "actualFormat" : "7z",
+    "declaredExtension" : "7z",
+    "path" : "7Z/sample.7z",
+    "reason" : "7Z 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "aac",
+    "declaredExtension" : "aac",
+    "path" : "AAC/sample.aac",
+    "reason" : "AAC 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "avi",
+    "declaredExtension" : "avi",
+    "path" : "AVI/sample.avi",
+    "reason" : "AVI 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "avif",
+    "declaredExtension" : "avif",
+    "path" : "AVIF/sample.avif",
+    "reason" : "AVIF 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "bmp",
+    "declaredExtension" : "bmp",
+    "path" : "BMP/sample.bmp",
+    "reason" : "BMP 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "doc",
+    "declaredExtension" : "doc",
+    "path" : "DOC/soffice.doc",
+    "reason" : "DOC 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "doc",
+    "declaredExtension" : "doc",
+    "path" : "DOC/textutil.doc",
+    "reason" : "DOC 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "docx",
+    "declaredExtension" : "docx",
+    "path" : "DOCX/soffice.docx",
+    "reason" : "DOCX 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "docx",
+    "declaredExtension" : "docx",
+    "path" : "DOCX/textutil.docx",
+    "reason" : "DOCX 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "flac",
+    "declaredExtension" : "flac",
+    "path" : "FLAC/sample.flac",
+    "reason" : "FLAC 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "gif",
+    "declaredExtension" : "gif",
+    "path" : "GIF/sample.gif",
+    "reason" : "GIF 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "gz",
+    "declaredExtension" : "gz",
+    "path" : "GZ/sample.gz",
+    "reason" : "GZ 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "gz",
+    "declaredExtension" : "tgz",
+    "path" : "GZ/sample.tgz",
+    "reason" : "GZ 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "heic",
+    "declaredExtension" : "heic",
+    "path" : "HEIC/sample.heic",
+    "reason" : "HEIC 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "ico",
+    "declaredExtension" : "ico",
+    "path" : "ICO/sample.ico",
+    "reason" : "ICO 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "jpeg",
+    "declaredExtension" : "jpeg",
+    "path" : "JPEG/sample.jpeg",
+    "reason" : "JPEG 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "jpeg",
+    "declaredExtension" : "jpg",
+    "path" : "JPEG/sample.jpg",
+    "reason" : "JPEG 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "m4a",
+    "declaredExtension" : "m4a",
+    "path" : "M4A/sample.m4a",
+    "reason" : "M4A 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "mkv",
+    "declaredExtension" : "mkv",
+    "path" : "MKV/sample.mkv",
+    "reason" : "MKV 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "mov",
+    "declaredExtension" : "mov",
+    "path" : "MOV/sample.mov",
+    "reason" : "MOV 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "mov",
+    "declaredExtension" : "qt",
+    "path" : "MOV/sample.qt",
+    "reason" : "MOV 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "mp3",
+    "declaredExtension" : "mp3",
+    "path" : "MP3/id3v2.mp3",
+    "reason" : "MP3 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "mp3",
+    "declaredExtension" : "mp3",
+    "path" : "MP3/no-id3.mp3",
+    "reason" : "MP3 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "mp4",
+    "declaredExtension" : "m4v",
+    "path" : "MP4/sample.m4v",
+    "reason" : "MP4 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "mp4",
+    "declaredExtension" : "mp4",
+    "path" : "MP4/sample.mp4",
+    "reason" : "MP4 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "ogg",
+    "declaredExtension" : "oga",
+    "path" : "OGG/sample.oga",
+    "reason" : "OGG 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "ogg",
+    "declaredExtension" : "ogg",
+    "path" : "OGG/sample.ogg",
+    "reason" : "OGG 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "pdf",
+    "declaredExtension" : "pdf",
+    "path" : "PDF/cupsfilter.pdf",
+    "reason" : "PDF 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "pdf",
+    "declaredExtension" : "pdf",
+    "path" : "PDF/soffice.pdf",
+    "reason" : "PDF 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "png",
+    "declaredExtension" : "png",
+    "path" : "PNG/sample.png",
+    "reason" : "PNG 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "ppt",
+    "declaredExtension" : "ppt",
+    "path" : "PPT/soffice.ppt",
+    "reason" : "PPT 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "pptx",
+    "declaredExtension" : "pptx",
+    "path" : "PPTX/soffice.pptx",
+    "reason" : "PPTX 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "text",
+    "declaredExtension" : "md",
+    "path" : "README.md",
+    "reason" : "보증 대상이 아닌 확장자 (.md) · 실제: 텍스트",
+    "rule" : "V8",
+    "verdict" : "unknown"
+  },
+  {
+    "actualFormat" : "tar",
+    "declaredExtension" : "tar",
+    "path" : "TAR/sample.tar",
+    "reason" : "TAR 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "tiff",
+    "declaredExtension" : "tif",
+    "path" : "TIFF/sample.tif",
+    "reason" : "TIFF 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "tiff",
+    "declaredExtension" : "tiff",
+    "path" : "TIFF/sample.tiff",
+    "reason" : "TIFF 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "wav",
+    "declaredExtension" : "wav",
+    "path" : "WAV/sample.wav",
+    "reason" : "WAV 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "webm",
+    "declaredExtension" : "webm",
+    "path" : "WEBM/sample.webm",
+    "reason" : "WEBM 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "webp",
+    "declaredExtension" : "webp",
+    "path" : "WEBP/lossless.webp",
+    "reason" : "WEBP 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "webp",
+    "declaredExtension" : "webp",
+    "path" : "WEBP/sample.webp",
+    "reason" : "WEBP 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "xls",
+    "declaredExtension" : "xls",
+    "path" : "XLS/soffice.xls",
+    "reason" : "XLS 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "xlsx",
+    "declaredExtension" : "xlsx",
+    "path" : "XLSX/soffice.xlsx",
+    "reason" : "XLSX 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  },
+  {
+    "actualFormat" : "zip",
+    "declaredExtension" : "zip",
+    "path" : "ZIP/sample.zip",
+    "reason" : "ZIP 확인",
+    "rule" : "V2",
+    "verdict" : "match"
+  }
+]

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- File Detective app icon: fox detective (approved concept, Character.dc.html "여우 탐정").
+     Source art is a 200x200 canvas whose rounded body spans 4..196 (192 units).
+     Placed on the macOS 1024 grid: 824x824 body at (100,100), i.e. scale 824/192.
+     The "채택" badge is a canvas label only and is intentionally not part of the icon. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <clipPath id="body">
+      <rect x="4" y="4" width="192" height="192" rx="44"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(100 100) scale(4.291667) translate(-4 -4)">
+    <rect x="4" y="4" width="192" height="192" rx="44" fill="#1f3b73"/>
+    <g clip-path="url(#body)">
+      <!-- trench coat -->
+      <path d="M48 196 L56 140 Q100 118 144 140 L152 196 Z" fill="#8a5a32"/>
+      <path d="M100 132 L76 134 L90 172 Z" fill="#6f4524"/>
+      <path d="M100 132 L124 134 L110 172 Z" fill="#6f4524"/>
+      <path d="M91 133 L100 154 L109 133 Z" fill="#f1e6d4"/>
+      <circle cx="88" cy="160" r="3" fill="#3f2614"/><circle cx="112" cy="160" r="3" fill="#3f2614"/>
+      <rect x="54" y="174" width="92" height="9" fill="#5a371b"/>
+      <rect x="94" y="172" width="12" height="13" rx="2" fill="none" stroke="#d9b26a" stroke-width="3"/>
+      <path d="M140 150 Q160 140 162 118" fill="none" stroke="#8a5a32" stroke-width="16" stroke-linecap="round"/>
+      <!-- ears -->
+      <path d="M58 74 L50 34 L82 56 Z" fill="#e8792b"/><path d="M142 74 L150 34 L118 56 Z" fill="#e8792b"/>
+      <path d="M62 66 L56 42 L75 56 Z" fill="#3b2416"/><path d="M138 66 L144 42 L125 56 Z" fill="#3b2416"/>
+      <!-- head -->
+      <path d="M58 74 Q100 40 142 74 Q136 112 100 126 Q64 112 58 74 Z" fill="#e8792b"/>
+      <!-- deerstalker hat -->
+      <path d="M68 60 Q68 24 100 22 Q132 24 132 60 Z" fill="#8b6a43"/>
+      <path d="M78 58 Q76 32 88 25 M100 22 V60 M122 58 Q124 32 112 25 M70 46 H130 M68 36 Q100 30 132 36" fill="none" stroke="#5e4428" stroke-width="2.2"/>
+      <path d="M66 58 Q100 50 134 58 L138 64 Q100 74 62 64 Z" fill="#6b4e2e"/>
+      <path d="M62 64 Q100 74 138 64 Q122 72 100 76 Q78 72 62 64 Z" fill="#4f381f"/>
+      <path d="M86 24 Q100 14 114 24" fill="none" stroke="#5e4428" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="100" cy="19" r="4.5" fill="#5e4428"/>
+      <!-- face -->
+      <path d="M64 86 Q84 96 100 124 Q74 116 64 86 Z" fill="#fff4e6"/><path d="M136 86 Q116 96 100 124 Q126 116 136 86 Z" fill="#fff4e6"/>
+      <ellipse cx="84" cy="88" rx="4.5" ry="5.5" fill="#1f1610"/><ellipse cx="116" cy="88" rx="4.5" ry="5.5" fill="#1f1610"/>
+      <circle cx="100" cy="113" r="5" fill="#1f1610"/>
+      <!-- paw + magnifier -->
+      <circle cx="162" cy="114" r="9" fill="#e8792b"/>
+      <path d="M161 93 L163 110" stroke="#2b2f36" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="166" cy="72" r="20" fill="#dbeafe" fill-opacity="0.75" stroke="#2b2f36" stroke-width="6"/>
+      <path d="M156 64 Q160 58 167 58" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
