@@ -6,7 +6,7 @@
 
 <p align="center">A free, open-source macOS app that finds files whose extension does not match what is actually inside them.</p>
 
-<p align="center">macOS 14 or later · Apple Silicon and Intel · MIT license</p>
+<p align="center"><a href="https://github.com/jaeyeonjo/file-detective/releases/download/v0.1.0/File-Detective-macOS.dmg"><b>Download for macOS</b></a> · macOS 14 or later · Apple Silicon and Intel · MIT license</p>
 
 File Detective checks the bytes of a file, not its name. Drop files or folders on its window or on the fox in the menu bar, and it tells you, for each file, which format the extension claims and which format the content really is. A `.png` that is actually a GIF, a `.docx` that is really an Excel workbook, or a `.mp3` that is a renamed text file all show up in red before you attach them anywhere.
 
@@ -38,7 +38,27 @@ It was built for QA work: when you test a service that accepts uploads, it is ea
 
 ## Install
 
-There is no downloadable build yet. Build it from source (it takes about a minute):
+1. **[Download File Detective for macOS](https://github.com/jaeyeonjo/file-detective/releases/download/v0.1.0/File-Detective-macOS.dmg)** (DMG for Apple Silicon and Intel, macOS 14 or later). This is an early pre-release; release notes are on the [releases page](https://github.com/jaeyeonjo/file-detective/releases).
+2. Open the DMG and drag **File Detective** into **Applications**.
+3. Open File Detective from Applications. The first launch needs one extra step, described below.
+
+### Opening the app the first time
+
+The app is not signed with an Apple Developer ID or notarized, so macOS blocks it the first time with a message that it could not verify the app. To open it anyway:
+
+1. Close the message.
+2. Open **System Settings → Privacy & Security** and scroll down to the note about File Detective.
+3. Click **Open Anyway**, confirm, and enter your password if asked.
+
+macOS remembers the choice; later launches open normally. Alternatively, run this once in Terminal after copying the app:
+
+```sh
+xattr -dr com.apple.quarantine "/Applications/File Detective.app"
+```
+
+### Building from source
+
+Building takes about a minute:
 
 ```sh
 brew install xcodegen
@@ -51,21 +71,7 @@ codesign --force --deep -s - build/Build/Products/Release/FileDetective.app
 
 Then move `build/Build/Products/Release/FileDetective.app` to **Applications** and open it.
 
-Requirements: macOS 14 or later, Xcode with Swift 6, and [Homebrew](https://brew.sh) for XcodeGen.
-
-### Opening an unsigned copy
-
-The app is not signed with an Apple Developer ID or notarized. A copy you build yourself usually opens normally. If you received the app from someone else, macOS blocks it the first time with a message that it could not verify the app. To open it anyway:
-
-1. Close the message.
-2. Open **System Settings → Privacy & Security** and scroll down to the note about File Detective.
-3. Click **Open Anyway**, confirm, and enter your password if asked.
-
-Alternatively, run this once in Terminal:
-
-```sh
-xattr -dr com.apple.quarantine /Applications/FileDetective.app
-```
+Requirements: macOS 14 or later, Xcode with Swift 6, and [Homebrew](https://brew.sh) for XcodeGen. A copy you build yourself opens without the extra first-launch step.
 
 ## Using it
 
