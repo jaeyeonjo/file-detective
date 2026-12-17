@@ -6,7 +6,7 @@
 
 <p align="center">A free, open-source macOS app that finds files whose extension does not match what is actually inside them.</p>
 
-<p align="center"><a href="https://github.com/jaeyeonjo/file-detective/releases/download/v0.1.0/File-Detective-macOS.dmg"><b>Download for macOS</b></a> · macOS 14 or later · Apple Silicon and Intel · MIT license</p>
+<p align="center"><a href="https://github.com/jaeyeonjo/file-detective/releases/download/v0.1.1/File-Detective-macOS.dmg"><b>Download for macOS</b></a> · macOS 14 or later · Apple Silicon and Intel · MIT license</p>
 
 File Detective checks the bytes of a file, not its name. Drop files or folders on its window or on the fox in the menu bar, and it tells you, for each file, which format the extension claims and which format the content really is. A `.png` that is actually a GIF, a `.docx` that is really an Excel workbook, or a `.mp3` that is a renamed text file all show up in red before you attach them anywhere.
 
@@ -39,7 +39,7 @@ It was built for QA work: when you test a service that accepts uploads, it is ea
 
 ## Install
 
-1. **[Download File Detective for macOS](https://github.com/jaeyeonjo/file-detective/releases/download/v0.1.0/File-Detective-macOS.dmg)** (DMG for Apple Silicon and Intel, macOS 14 or later). This is an early pre-release; release notes are on the [releases page](https://github.com/jaeyeonjo/file-detective/releases).
+1. **[Download File Detective for macOS](https://github.com/jaeyeonjo/file-detective/releases/download/v0.1.1/File-Detective-macOS.dmg)** (DMG for Apple Silicon and Intel, macOS 14 or later). This is an early pre-release; release notes are on the [releases page](https://github.com/jaeyeonjo/file-detective/releases).
 2. Open the DMG and drag **File Detective** into **Applications**.
 3. Open File Detective from Applications. The first launch needs one extra step, described below.
 
