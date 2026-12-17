@@ -5,7 +5,7 @@ import XCTest
 /// Plan §3.1 verdict table, exhaustively.
 final class VerdictTableTests: XCTestCase {
     let guaranteed = FormatID.guaranteed
-    let nonGuaranteedExtensions = ["txt", "csv", "json", "html", "exe"]
+    let nonGuaranteedExtensions = ["exe", "dmg", "psd", "bin", "dat"]
     let nonGuaranteedContent: [FormatID] = [.text, .unidentified, .zipOther, .cfbOther, .bmffOther, .mpegTS]
 
     func testRegistryHas34GuaranteedFormats() {

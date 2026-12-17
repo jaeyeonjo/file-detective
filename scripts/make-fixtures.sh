@@ -350,10 +350,11 @@ printf '한글 텍스트 샘플입니다. UTF-8 multibyte text fixture.\n' > "$T
 printf 'UTF-16 fixture text with BOM.\n' | iconv -f UTF-8 -t UTF-16 > "$TXT/utf16-bom.txt"
 printf 'BMW parts list\nBM-100 bracket\nBM-200 hinge\n' > "$TXT/starts-with-bm.txt"
 for f in sample.txt sample.csv sample.json sample.xml sample.md sample.svg utf8-korean.txt utf16-bom.txt; do
-  put "$TXT/$f" "nearmiss/text/$f" text unknown "synthetic text"
+  put "$TXT/$f" "nearmiss/text/$f" text match "synthetic text (VT)"
 done
-put "$TXT/starts-with-bm.txt" nearmiss/text/starts-with-bm.txt text unknown "text starting with 'BM' (BMP weak-magic near-miss)"
+put "$TXT/starts-with-bm.txt" nearmiss/text/starts-with-bm.txt text match "text starting with 'BM' (BMP weak-magic near-miss)"
 put "$TXT/sample.txt" nearmiss/text/text-as.png text mismatch "plain text named .png (AC-E4 V7)"
+put img.png nearmiss/text/png-as.md png mismatch "PNG named .md (VT)"
 
 # ---------------------------------------------------------------------------
 # 사용자 수집 파일 → manifest

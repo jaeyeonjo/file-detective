@@ -27,6 +27,7 @@ It was built for QA work: when you test a service that accepts uploads, it is ea
   - Documents: PDF, DOCX, XLSX, PPTX, HWPX, DOC, XLS, PPT, HWP
   - Audio and video: MP4, MOV, M4A, WebM, MKV, AVI, WAV, MP3, OGG, FLAC, AAC
   - Archives: ZIP, 7Z, RAR, GZ, TAR
+- **Text files checked too.** `.md`, `.txt`, `.csv`, `.json`, `.xml`, `.html`, `.yaml`, `.log`, `.svg` and other text extensions match when the content is UTF-8, UTF-16 or ASCII text, and show as a mismatch when the content is binary (for example a PNG renamed to `notes.md`). Text formats have no signature, so a `.md` file holding CSV is still a match. Text in a legacy encoding such as EUC-KR is confirmed by the system's `/usr/bin/file` and reported as unknown rather than a mismatch.
 - **Looks inside containers.** Office files, HWPX and EPUB are all ZIP files, and DOC, XLS, PPT and HWP all share one older Microsoft container. File Detective reads the ZIP entries, the compound-file streams, the ISO BMFF brands and track handlers, and the Matroska DocType to tell them apart.
 - **Shows its evidence.** Every result lists the first 16 bytes with the signature highlighted, plus the container detail it used, and a one-line explanation of why it decided what it did.
 - **Avoids false alarms.** Derived formats (`.epub`, `.odt`, `.docm`, `.m4b`, `.dng` and others) are reported as unknown, not mismatch. When the engine is about to report a mismatch, it asks the system's `/usr/bin/file` for a second opinion and backs off if the two disagree.

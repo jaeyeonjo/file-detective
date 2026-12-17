@@ -48,7 +48,7 @@ public struct Detector: Sendable {
         var systemMIME: String?
         if decision.needsSecondOpinion, let claimed = decision.claimed {
             systemMIME = await oracle.mimeType(for: resolved)
-            if let mime = systemMIME, claimed.mimeTypes.contains(mime) {
+            if let mime = systemMIME, claimed.acceptsSystemMIME(mime) {
                 decision.verdict = .unknown
                 decision.rule = .secondOpinion
                 decision.reason = "엔진·시스템 판정 불일치 (엔진: \(classification.format?.displayName ?? "미상"), 시스템: \(mime))"

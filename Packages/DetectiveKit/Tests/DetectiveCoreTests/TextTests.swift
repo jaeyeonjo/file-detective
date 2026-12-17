@@ -32,12 +32,13 @@ final class TextTests: XCTestCase {
         XCTAssertNil(TextClassifier.classify(cut, truncated: false))
     }
 
-    /// AC-E4: text files with their own extension → unknown; text named .png → mismatch "미상"-class.
+    /// AC-E4 + VT: text files with a text extension → match; text named .png → mismatch "미상"-class.
     func testTextVerdicts() {
         for ext in ["txt", "csv", "json", "xml", "md", "svg"] {
             let r = detect(ascii("name,value\nfoo,1\n"), "sample.\(ext)")
             XCTAssertEqual(r.actualFormat, .text)
-            XCTAssertEqual(r.verdict, .unknown, ext)
+            XCTAssertEqual(r.verdict, .match, ext)
+            XCTAssertEqual(r.rule, .vt, ext)
             XCTAssertTrue(r.evidence.contains(.text(encoding: "ascii")))
         }
         let disguised = detect(ascii("<html><body>hi</body></html>\n"), "photo.png")
@@ -50,11 +51,17 @@ final class TextTests: XCTestCase {
         XCTAssertFalse(files.isEmpty, "nearmiss/text corpus missing")
         for url in files {
             let r = await testDetector.detect(url: url)
+            if url.lastPathComponent == "png-as.md" {
+                XCTAssertEqual(r.actualFormat, .png)
+                XCTAssertEqual(r.verdict, .mismatch)
+                XCTAssertEqual(r.rule, .vt)
+                continue
+            }
             XCTAssertEqual(r.actualFormat, .text, url.lastPathComponent)
             if FormatID.guaranteedFormat(forExtension: url.pathExtension) != nil {
                 XCTAssertEqual(r.verdict, .mismatch, url.lastPathComponent)
             } else {
-                XCTAssertEqual(r.verdict, .unknown, url.lastPathComponent)
+                XCTAssertEqual(r.verdict, .match, url.lastPathComponent)
             }
         }
     }

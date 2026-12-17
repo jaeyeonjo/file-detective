@@ -57,6 +57,25 @@ public enum FormatID: String, Codable, Sendable, CaseIterable, Hashable {
 
     public var isGuaranteed: Bool { Self.guaranteedSet.contains(self) }
 
+    /// Extensions that only promise plain text (rule VT). Content must decode as UTF-8/UTF-16/ASCII.
+    public static let textExtensions: Set<String> = [
+        "txt", "text", "md", "markdown", "csv", "tsv", "json", "xml", "html", "htm",
+        "yaml", "yml", "log", "ini", "cfg", "conf", "toml", "rtf", "svg", "srt", "vtt",
+    ]
+
+    /// True when `/usr/bin/file` reporting `mime` agrees with this format being the content.
+    /// Text accepts any `text/*` type plus the structured text types `file` reports.
+    public func acceptsSystemMIME(_ mime: String) -> Bool {
+        if self == .text {
+            return mime.hasPrefix("text/") || Self.structuredTextMIMEs.contains(mime)
+        }
+        return mimeTypes.contains(mime)
+    }
+
+    private static let structuredTextMIMEs: Set<String> = [
+        "application/json", "application/xml", "image/svg+xml", "application/x-wine-extension-ini",
+    ]
+
     private static let guaranteedSet = Set(guaranteed)
 
     /// Canonical extension aliases (lowercased). Empty for special classes.

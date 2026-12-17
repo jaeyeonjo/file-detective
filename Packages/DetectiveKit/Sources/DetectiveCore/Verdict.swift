@@ -18,6 +18,8 @@ public enum VerdictRule: String, Codable, Sendable, CaseIterable, Hashable {
     /// WebM content named .mkv or Matroska content named .webm (user policy): unknown.
     case v6b = "V6b"
     case v7 = "V7"
+    /// Text-family extension (.md, .txt, .csv, ...): text content matches, anything else is a mismatch.
+    case vt = "VT"
     case v8 = "V8"
     /// A V5/V6/V7 mismatch downgraded because `/usr/bin/file` agreed with the extension.
     case secondOpinion = "V-2nd"
@@ -49,7 +51,7 @@ public struct VerdictDecision: Sendable, Hashable {
     public var reason: String
     /// Guaranteed format implied by the extension, if any.
     public var claimed: FormatID?
-    /// True for V5/V6/V7: the caller should ask the `FileOracle` before reporting a mismatch.
+    /// True for V5/V6/V7/VT mismatches: the caller should ask the `FileOracle` before reporting a mismatch.
     public var needsSecondOpinion: Bool
 }
 
@@ -61,7 +63,8 @@ public struct VerdictDecision: Sendable, Hashable {
 ///   - ext: declared extension without the dot; case-insensitive; nil or empty means none.
 public func decideVerdict(actual: FormatID?, failure: InspectionFailure?, ext: String?) -> VerdictDecision {
     let e = ext?.lowercased() ?? ""
-    let claimed = e.isEmpty ? nil : FormatID.guaranteedFormat(forExtension: e)
+    let isTextExtension = !e.isEmpty && FormatID.textExtensions.contains(e)
+    let claimed: FormatID? = e.isEmpty ? nil : (isTextExtension ? .text : FormatID.guaranteedFormat(forExtension: e))
 
     func decision(_ v: Verdict, _ r: VerdictRule, _ reason: String, second: Bool = false) -> VerdictDecision {
         VerdictDecision(verdict: v, rule: r, reason: reason, claimed: claimed, needsSecondOpinion: second)
@@ -89,6 +92,14 @@ public func decideVerdict(actual: FormatID?, failure: InspectionFailure?, ext: S
     // V3
     if a == .encryptedOOXML || a == .drmWrapped {
         return decision(.unknown, .v3, "암호화/DRM 문서라 내용을 확인할 수 없습니다")
+    }
+    // VT: text-family extensions only say "this is text"; md, txt and csv cannot be told apart.
+    if isTextExtension {
+        if a == .text {
+            return decision(.match, .vt, "텍스트 확인 (.\(e))")
+        }
+        let actualText = a == .unidentified ? "바이너리 (포맷 미상)" : a.displayName
+        return decision(.mismatch, .vt, "표기 텍스트 (.\(e)) → 실제 \(actualText)", second: true)
     }
     // V4
     if let family = FormatFamily.family(forExtension: e), family.members.contains(a) {

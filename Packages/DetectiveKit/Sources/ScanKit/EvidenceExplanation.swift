@@ -75,6 +75,10 @@ public enum EvidenceExplanation {
         }
 
         guard result.verdict == .mismatch, let claimed = result.claimedFormat else { return out }
+        if claimed == .text {
+            out.append("텍스트 파일이라면 UTF-8·UTF-16 문자로만 이루어져야 하고 NUL(00) 바이트가 없어야 합니다.")
+            return out
+        }
         if let actual, let group = ContainerGroup.of(claimed), ContainerGroup.of(actual) == group {
             out.append("\(claimed.displayName)와 \(actual.displayName)는 같은 \(group.rawValue) 컨테이너라 앞 바이트로는 구분되지 않습니다.")
             out.append("아래 근거(\(distinguishingEvidence(group, in: result)))로 판정했습니다.")

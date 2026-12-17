@@ -62,15 +62,16 @@
     {"path": "nearmiss/family-mka/sample.mka", "format": "MKV", "verdict": "unknown", "note": "ffmpeg flac -f matroska named .mka; MKV family ext"},
     {"path": "nearmiss/family-opus/sample.opus", "format": "OGG", "verdict": "unknown", "note": "ffmpeg libopus -f ogg named .opus; OGG family ext"},
     {"path": "nearmiss/mp3-big-art/sample.mp3", "format": "MP3", "verdict": "match", "note": "ffmpeg: ID3v2.3 APIC ~5 MB noise PNG + mp3 frames"},
-    {"path": "nearmiss/text/sample.txt", "format": "text", "verdict": "unknown", "note": "synthetic text"},
-    {"path": "nearmiss/text/sample.csv", "format": "text", "verdict": "unknown", "note": "synthetic text"},
-    {"path": "nearmiss/text/sample.json", "format": "text", "verdict": "unknown", "note": "synthetic text"},
-    {"path": "nearmiss/text/sample.xml", "format": "text", "verdict": "unknown", "note": "synthetic text"},
-    {"path": "nearmiss/text/sample.md", "format": "text", "verdict": "unknown", "note": "synthetic text"},
-    {"path": "nearmiss/text/sample.svg", "format": "text", "verdict": "unknown", "note": "synthetic text"},
-    {"path": "nearmiss/text/utf8-korean.txt", "format": "text", "verdict": "unknown", "note": "synthetic text"},
-    {"path": "nearmiss/text/utf16-bom.txt", "format": "text", "verdict": "unknown", "note": "synthetic text"},
-    {"path": "nearmiss/text/starts-with-bm.txt", "format": "text", "verdict": "unknown", "note": "text starting with 'BM' (BMP weak-magic near-miss)"},
-    {"path": "nearmiss/text/text-as.png", "format": "text", "verdict": "mismatch", "note": "plain text named .png (AC-E4 V7)"}
+    {"path": "nearmiss/text/sample.txt", "format": "text", "verdict": "match", "note": "synthetic text (VT)"},
+    {"path": "nearmiss/text/sample.csv", "format": "text", "verdict": "match", "note": "synthetic text (VT)"},
+    {"path": "nearmiss/text/sample.json", "format": "text", "verdict": "match", "note": "synthetic text (VT)"},
+    {"path": "nearmiss/text/sample.xml", "format": "text", "verdict": "match", "note": "synthetic text (VT)"},
+    {"path": "nearmiss/text/sample.md", "format": "text", "verdict": "match", "note": "synthetic text (VT)"},
+    {"path": "nearmiss/text/sample.svg", "format": "text", "verdict": "match", "note": "synthetic text (VT)"},
+    {"path": "nearmiss/text/utf8-korean.txt", "format": "text", "verdict": "match", "note": "synthetic text (VT)"},
+    {"path": "nearmiss/text/utf16-bom.txt", "format": "text", "verdict": "match", "note": "synthetic text (VT)"},
+    {"path": "nearmiss/text/starts-with-bm.txt", "format": "text", "verdict": "match", "note": "text starting with 'BM' (BMP weak-magic near-miss)"},
+    {"path": "nearmiss/text/text-as.png", "format": "text", "verdict": "mismatch", "note": "plain text named .png (AC-E4 V7)"},
+    {"path": "nearmiss/text/png-as.md", "format": "png", "verdict": "mismatch", "note": "PNG named .md (VT)"}
   ]
 }

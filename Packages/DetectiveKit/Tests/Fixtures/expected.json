@@ -259,9 +259,9 @@
     "actualFormat" : "text",
     "declaredExtension" : "md",
     "path" : "README.md",
-    "reason" : "보증 대상이 아닌 확장자 (.md) · 실제: 텍스트",
-    "rule" : "V8",
-    "verdict" : "unknown"
+    "reason" : "텍스트 확인 (.md)",
+    "rule" : "VT",
+    "verdict" : "match"
   },
   {
     "actualFormat" : "tar",
